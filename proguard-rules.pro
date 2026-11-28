@@ -1,1 +1,1 @@
-# Add app-specific R8 rules here if minification is enabled.
+# App-specific R8 rules. Minification is disabled in this starter build.

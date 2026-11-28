@@ -6,7 +6,6 @@ plugins {
 android {
     namespace = "com.arrowescape.game"
     compileSdk = 36
-
     defaultConfig {
         applicationId = "com.arrowescape.game"
         minSdk = 24
@@ -14,21 +13,13 @@ android {
         versionCode = 1
         versionName = "1.0.0"
     }
-
     buildTypes {
-        debug {
-            applicationIdSuffix = ".debug"
-            versionNameSuffix = "-debug"
-        }
+        debug { applicationIdSuffix = ".debug"; versionNameSuffix = "-debug" }
         release {
             isMinifyEnabled = false
-            proguardFiles(
-                getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro"
-            )
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
-
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -37,6 +28,6 @@ android {
 }
 
 dependencies {
-    implementation("com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.7.0")
     implementation("androidx.core:core-ktx:1.17.0")
+    implementation("com.google.android.gms:play-services-ads:24.7.0")
 }
